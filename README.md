@@ -7,8 +7,14 @@ VirtualBox (rede Host-Only), Kali Linux, Metasploitable 2 e Medusa.
 - Web:
 - SMB:
 ## Wordlist:
-- Lista: 
-
+- Lista: ![Nomes de usuários](wordlists/users.txt)
+- Lista: ![Nomes de Senha](wordlists/pass.txt)
 ## Comandos utilizados:
-- ```ping```
+### Durante o cenário FTP:
+- ```ping```, ```nmap -sV -p```, ```ftp```, ```echo -e "user/nmsfadmin/nadin/nroot,postgres,test">users.txt```, ```echo -e "123456,admin,teste,password,qwerty,msfadmin">pass.txt```, ```medusa -h -U users.txt -P pass.txt -M ftp -t 5```
+- 192.168.56.101
 - 
+### Durante o Cenário Web:
+-
+### Durante o cenário SMB:
+-
