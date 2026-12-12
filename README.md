@@ -3,18 +3,17 @@ Simulação de força bruta em ambiente controlado com Kali e Metasploitable 2
 ## Ambientes: 
 VirtualBox (rede Host-Only), Kali Linux, Metasploitable 2 e Medusa.
 ## Cenários Testados:
-- FTP:  ![Resultado do Medusa no FTP](<Images/Ataque de força bruta tipo FTP com medusa.png>)
-- Web:  ![Resultado do Medusa no WEB](<Images/
-- SMB:
+- FTP: ![Resultado do Medusa no FTP](<Images/Ataque de força bruta tipo FTP com medusa.png>)
+- Web: ![Resultado do Medusa no WEB](<Images/Images/Resultado no DVWA.png>)
+- SMB: ![Resultado do Medusa no SMB](<
 ## Wordlist:
 - Lista: ![Nomes de usuários](wordlists/users.txt)
 - Lista: ![Nomes de Senha](wordlists/pass.txt)
 ## Comandos utilizados:
 ### Durante o cenário FTP:
 - ```ping```, ```nmap -sV -p```, ```ftp```, ```echo -e "user/nmsfadmin/nadin/nroot,postgres,test">users.txt```, ```echo -e "123456,admin,teste,password,qwerty,msfadmin">pass.txt```, ```medusa -h -U users.txt -P pass.txt -M ftp -t 5```
-- 192.168.56.101
 - 
 ### Durante o Cenário Web:
--
+- ```medusa```, ```-h```, ```-U```, ```-P```, ```-M```, ```-m FORM```, ```-m FORM-DATA```, ```-m DENY-SIGNAL```, ```-t```
 ### Durante o cenário SMB:
 -
