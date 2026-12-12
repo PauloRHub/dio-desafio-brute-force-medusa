@@ -1,1 +1,1 @@
-user,msfadmin,adin,root,postgres,test
+user,msfadmin,adin,admin,root,postgres,test
