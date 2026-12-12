@@ -18,5 +18,5 @@ VirtualBox (rede Host-Only), Kali Linux, Metasploitable 2 e Medusa.
 ### Durante o Cenário Web:
 - ```medusa```, ```-h```, ```-U```, ```-P```, ```-M```, ```-m FORM```, ```-m FORM-DATA```, ```-m DENY-SIGNAL```, ```-t```
 ### Durante o cenário SMB:
-- ```enum4linux -a```, ```tee```, ```medusa -h -U -P -M -t -T```, ```smbclient -L // -U```
+- ```enum4linux -a```, ```tee```, ```echo -e```, ```medusa -h -U -P -M -t -T```, ```smbclient -L // -U```
 ## Proteção:
