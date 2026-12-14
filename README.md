@@ -9,7 +9,7 @@ VirtualBox (rede Host-Only), Kali Linux, Metasploitable 2 e Medusa.
 ## Wordlist:
 - Lista: ![Nomes de usuários](wordlists/users.txt)
 - Lista: ![Nomes de Senha](wordlists/pass.txt)
-- Lista: ![Nomes de usuários SMB](
+- Lista: ![Nomes de usuários SMB](wordlists/smb_users.txt)
 - Lista: ![Nomes de Senha-Spray]
 ## Comandos utilizados:
 ### Durante o cenário FTP:
