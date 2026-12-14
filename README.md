@@ -10,7 +10,7 @@ VirtualBox (rede Host-Only), Kali Linux, Metasploitable 2 e Medusa.
 - Lista: ![Nomes de usuários](wordlists/users.txt)
 - Lista: ![Nomes de Senha](wordlists/pass.txt)
 - Lista: ![Nomes de usuários SMB](wordlists/smb_users.txt)
-- Lista: ![Nomes de Senha-Spray]
+- Lista: ![Nomes de Senha-Spray](wordlists/pass_spray.txt)
 ## Comandos utilizados:
 ### Durante o cenário FTP:
 - ```ping```, ```nmap -sV -p```, ```ftp```, ```echo -e "user/nmsfadmin/nadin/nroot,postgres,test">users.txt```,
@@ -20,3 +20,6 @@ VirtualBox (rede Host-Only), Kali Linux, Metasploitable 2 e Medusa.
 ### Durante o cenário SMB:
 - ```enum4linux -a```, ```tee```, ```echo -e```, ```medusa -h -U -P -M -t -T```, ```smbclient -L // -U```
 ## Proteção:
+Contra FTP: Reforçar autentificação por meio de multifator, trocar as senhas fracas pelas as fortes, restrigir as tentativas de login com bloqueio de IP temporário apos falhas consecutivas, troque o FTP clássico por SFTP ou FTPS para criptografar autenticação e transferência de arquivos.
+Contra WEB: CAPTCHA exija um desafio visual ou comportamental apenas depois de 2 ou 3 tentativas incorretas, barrando bots. Tokens Anti-CSRF, scripts simples que disparam requisições POST diretas sem ler e renovar o token falham imediatamente. Autentificação multifator não deixando acessar sem o segundo fator. Bloqueio de conta àpos varias tentativas.
+Contra SMB: Uso de senhas fortes em vez de senahs comuns e a verificação por meios de auditorias como de senhas vazadas e maneiras de precaver, bloqueio por IP de origem como o password spraying parte geralmente do mesmo IP falhando em vários usuários diferentes em sequência. Monitoramento inteligente por algoritimo de comportamento, meio da segmentação da rede para os serviços internos não devem ser exposto.
