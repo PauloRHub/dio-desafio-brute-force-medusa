@@ -5,11 +5,11 @@ VirtualBox (rede Host-Only), Kali Linux, Metasploitable 2 e Medusa.
 ## Cenários Testados:
 - FTP: ![Resultado do Medusa no FTP](<Images/Ataque de força bruta tipo FTP com medusa.png>)
 - Web: ![Resultado do Medusa no WEB](<Images/Images/Resultado no DVWA.png>)
-- SMB: ![Resultado do Medusa no SMB](<
+- SMB: ![Resultado do Medusa no SMB](<Images/Comando de ataque password spraying em SMB com medusa.png>)
 ## Wordlist:
 - Lista: ![Nomes de usuários](wordlists/users.txt)
 - Lista: ![Nomes de Senha](wordlists/pass.txt)
-- Lista: ![Nomes de usuários SMB]
+- Lista: ![Nomes de usuários SMB](
 - Lista: ![Nomes de Senha-Spray]
 ## Comandos utilizados:
 ### Durante o cenário FTP:
