@@ -8,9 +8,9 @@ VirtualBox (rede Host-Only), Kali Linux, Metasploitable 2 e Medusa.
 - SMB: ![Resultado do Medusa no SMB](<Images/Comando de ataque password spraying em SMB com medusa.png>)
 ## Wordlist:
 - Lista: [Nomes de usuários](wordlists/users.txt)
-- Lista: ![Nomes de Senha](wordlists/pass.txt)
-- Lista: ![Nomes de usuários SMB](wordlists/smb_users.txt)
-- Lista: ![Nomes de Senha-Spray](wordlists/pass_spray.txt)
+- Lista: [Nomes de Senha](wordlists/pass.txt)
+- Lista: [Nomes de usuários SMB](wordlists/smb_users.txt)
+- Lista: [Nomes de Senha-Spray](wordlists/pass_spray.txt)
 ## Comandos utilizados:
 ### Durante o cenário FTP:
 - ```ping```, ```nmap -sV -p```, ```ftp```, ```echo -e "user/nmsfadmin/nadin/nroot,postgres,test">users.txt```,
